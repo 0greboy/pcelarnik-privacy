@@ -1,6 +1,7 @@
-# Safety: this repository should only contain the approved static policy page.
+# Safety: this repository should only contain the approved static policy and deletion pages.
 *
 !index.html
+!delete-account.html
 !README.md
 !.gitignore
 
